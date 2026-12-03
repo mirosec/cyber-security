@@ -68,6 +68,7 @@ Source for this part: [Traficom Cybermeter - User guide](https://terokarvinen.co
 
 ### Traficom: Kybermittari spreadsheet (The actual tool) - Brief overview
 
+TBD
 
 ---
 Further reading: [Extra course material - Cybermeter](https://terokarvinen.com/kybermittari/)
@@ -76,9 +77,16 @@ Further reading: [Extra course material - Cybermeter](https://terokarvinen.com/k
 
 ## a) Make-belief analysis. Write a short story for choosing a couple of subpoints in Kybermittari. Have imaginary persons with roles, write a story by having them speak, decide and comment on maturity. Make sure they have different expertice, e.g. also outside cybersecurity. You can choose a couple of subpoints (2d, 2e...) on any domain (critical, asset...). Add a screenshot of what they ended up with. (No technical tests on computer required, apart from using the spreadsheet.)
 
+TBD
+
 ---
 
 ## b) Sucks or succeeds. How could Kybermittari process be really useless? How could it be really useful? (No tests on computer required.)
+
+TBD
+
 ---
 
 ## c) Competition. What approaches, models or tools could compete with Kybermittari? Are there any benefits or downsides for those? Feel free to find your own sources. (No tests on computer required. 1-2 examples are enough.)
+
+TBD
