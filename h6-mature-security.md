@@ -1,4 +1,4 @@
-# h6 Mature
+# h6 Cyber Security Maturity
 
 This is the sixth assignment for the course - https://terokarvinen.com/cyber-security/
 
@@ -6,13 +6,71 @@ This is the sixth assignment for the course - https://terokarvinen.com/cyber-sec
 
 ## x) Read and summarize (With some bullet points. No tests on computer required.)
 
-    Traficom: Cybermeter - User guide:
-        Summary and checklist of the assessment process (p 10)
-        3 Cybermeter maturity model (p 11-14)
-        The Cybermeter maturity report (p 23)
-    Traficom: Kybermittari spreadsheet (The actual tool)
-        Have a brief overview. (No need to read everything)
-    (Feel free to check Tero's short Kybermittari page if you need extra material.)
+Source for this part: [Traficom Cybermeter - User guide](https://terokarvinen.com/kybermittari/files/Kybermittari_Cybermeter_User_Guide_V1.pdf)
+
+### Cybermeter assessment process -  Summary and checklist of the assessment process (p 10):
+
+
+**1. Initiate assessment**
+
+    - Management defines object of assessment
+    - Assessment sponsor and facilitator are appointed
+    
+**2. Prepare assessment**
+
+    Sponsor and facilitator:
+
+    - define operating area to be assessed, in addition to critical dependencies (e.g. systems, processes, data assets)
+    - identify specialists required from the organization, agree upon assessment method and schedule
+
+**3. Conduct assessment**
+
+    - Facilitator teams up with other participants
+    - They conduct assessment using a selected assessment method from Cybermeter self-assessment tool
+
+**4. Identify development activities**
+
+    - Facilitator analyses assessment results
+    - Assessment team defines target level for organisation's operations
+    - They identify and prioritise development activities defined in development plans
+
+**5. Perform activities and update assessement**
+
+    - Organisation carries out development plant activities
+    - Updates the assessment
+    - Launches re-assessment process if required
+
+---
+
+### Cybermeter maturity model (p 11-14
+
+    - Cybermeter is a maturity model designed for assessment and development of cybersecurity capabilities
+    - Includes four domain-specific maturity indicator levels (MIL 0-3) from weak to strong systematic and advanced activities
+    - Key concepts include capability, maturity model and operating area
+    - Level is calculated based on practices implemented and their difficulty level
+    - Attaining a MIL requires the practices of the level to be implemented and all the previous levels to be fully implemented
+    
+    - Cybermeter consists of 11 cybersecurity domains with objectives and practices 
+    - Domains are set in a recommended assessment order starting from protection of critical services
+    - Practices represent typical and proven procedures
+    - Cybermeter has 52 objectives split into cybersec and general management
+    
+---
+
+### The Cybermeter maturity report (p 23)
+
+    - A detailed report intended for analysis and reporting assessment results
+    - intended for cybersecurity and risk management professionals and other technically responsible persons
+    - Includes 11 domains and their objectives all of which are given a MIL
+    - Results can be compared to previous Maturity level data and reference group data
+    
+---
+
+### Traficom: Kybermittari spreadsheet (The actual tool) - Brief overview
+
+
+---
+Further reading: [Extra course material - Cybermeter](https://terokarvinen.com/kybermittari/)
     
 ---
 
