@@ -81,7 +81,61 @@ Further reading: [Extra course material - Cybermeter](https://terokarvinen.com/k
 
 ## a) Make-belief analysis. Write a short story for choosing a couple of subpoints in Kybermittari. Have imaginary persons with roles, write a story by having them speak, decide and comment on maturity. Make sure they have different expertice, e.g. also outside cybersecurity. You can choose a couple of subpoints (2d, 2e...) on any domain (critical, asset...). Add a screenshot of what they ended up with. (No technical tests on computer required, apart from using the spreadsheet.)
 
-TBD
+BirdReal is a company running an app and a service for competitive bird watching. 
+
+**Participants**
+- Cornelia the CEO
+- Cecil the CISO
+- Harpo the HR manager
+- Eustace the Engineering Lead
+- Fiona the finance manager
+
+_All characters, organisations and events appearing in this work are fictitious. Any resemblance to real persons, living or dead, is a wild coincidence._
+
+Used for inspiration: [CISA response plan](https://www.cisa.gov/sites/default/files/publications/Incident-Response-Plan-Basics_508c.pdf)
+
+---
+
+**CRITICAL - Minimisation of the impact of cyber security Incidents on Critical Services**
+
+**3a - Your response cover plan covers all of your critical services**
+
+**Cornelia:** Thank you for joining. In our last Cybermeter assessement meeting we assessed the governance of our critical services, now continuing to minimising the impact of cyber security incidents on our critical services under **3a**, does our response plan cover all of our critical services?
+
+**Cecil:** We have worked with Eustace to make a thorough inventory of our current critical services, assets and infrastructure to make sure everything is included in our response plan.
+
+**Eustace:** The plan doesn't however include the infrastructure coming with the planned company acquisition next year. We should update the plan later to make sure everything is included.
+
+
+<img width="2236" height="234" alt="image" src="https://github.com/user-attachments/assets/c34786fc-8014-4e9b-98eb-1f7718bca5ae" />
+
+---
+**Critical 3c - Your response plan is understood by all staff who are involved with your organisation's response function**
+
+**Cecil:** Regarding **3c**, we still have a lot to do. We have appointed incident, tech and communications managers, but our staff training is lacking. Phishing attacks have been on the rise and are getting more sophisticated each day. Prevention is the best minimisation and our staff also needs to know what to do in case they fall victim to phishing. We don't have the resources to train our staff internally.
+
+**Harpo:** Our staff consists mostly of young people with low attention spans, so we need to make sure we have the right type of training. I've heard from a colleague in another company that they had a good reception of gamified Hoxhunt phishing training.
+
+**Fiona:** Unfortunately there is no room in the budget for any additional training this year, we could however allocate funds to staff security training next year. 
+
+
+<img width="3309" height="123" alt="image" src="https://github.com/user-attachments/assets/aa3b1827-e045-4e7a-a3f1-b26713ef6399" />
+
+---
+
+**Critical 3f - Your incident response plan is comprehensive (i.e. covers the complete lifecycle of an incident, roles and responsibilities, and reporting) and covers likely impacts of both known attack patterns and of possible attacks, previously unseen.**
+
+**Cornelia:** One more part and you can go do your push ups, do we have a clear plan on what we're going to do after a cyber incident is over?
+
+**Eustace:** Well, usually we just fix whatever the vulnerability was and then have a retrospective meeting to find someone to blame
+
+**Cecil:** We need to have a formal process, where we find out what actually went wrong, update our policies accordingly and make sure everything is communicated to relevant parties.
+
+**Harpo:** Please focus on the big picture and find out what the problem was in our processes, don't put the blame on a single person, I have enough work as it is.
+
+
+<img width="3217" height="220" alt="image" src="https://github.com/user-attachments/assets/6ee7859f-91d2-44f6-8500-df3601dd1bb3" />
+
 
 ---
 
