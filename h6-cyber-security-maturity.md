@@ -44,13 +44,13 @@ Source for this part: [Traficom Cybermeter - User guide](https://terokarvinen.co
 
 ### Cybermeter maturity model (p 11-14
 
-    - Cybermeter is a maturity model designed for assessment and development of cybersecurity capabilities
+- Cybermeter is a maturity model designed for assessment and development of cybersecurity capabilities
     - Includes four domain-specific maturity indicator levels (MIL 0-3) from weak to strong systematic and advanced activities
     - Key concepts include capability, maturity model and operating area
     - Level is calculated based on practices implemented and their difficulty level
     - Attaining a MIL requires the practices of the level to be implemented and all the previous levels to be fully implemented
     
-    - Cybermeter consists of 11 cybersecurity domains with objectives and practices 
+- Cybermeter consists of 11 cybersecurity domains with objectives and practices 
     - Domains are set in a recommended assessment order starting from protection of critical services
     - Practices represent typical and proven procedures
     - Cybermeter has 52 objectives split into cybersec and general management
@@ -59,16 +59,20 @@ Source for this part: [Traficom Cybermeter - User guide](https://terokarvinen.co
 
 ### The Cybermeter maturity report (p 23)
 
-    - A detailed report intended for analysis and reporting assessment results
-    - intended for cybersecurity and risk management professionals and other technically responsible persons
-    - Includes 11 domains and their objectives all of which are given a MIL
-    - Results can be compared to previous Maturity level data and reference group data
+- A detailed report intended for analysis and reporting assessment results
+- intended for cybersecurity and risk management professionals and other technically responsible persons
+- Includes 11 domains and their objectives all of which are given a MIL
+- Results can be compared to previous Maturity level data and reference group data
     
 ---
 
 ### Traficom: Kybermittari spreadsheet (The actual tool) - Brief overview
 
-TBD
+The Cybermeter excel [file] (https://terokarvinen.com/kybermittari/files/Kybermittarin%20arviointity%C3%B6kalu_v2.1_20230829.xlsx) opens with a summary page where you can get a comprehensive overview of all the cybersecurity domains and their maturity levels. You can also choose the language for the excel, in this case I chose English to match the assignment. You can also import/export data to/from your current excel.
+
+In the summary you can describe the scope of the assessment and a credible worst-case scenario with a choice of impact severity. There is also a table for identifying critical functions. The summary also includes link to various reports, such as a management report, which gives a clear and simple meter for presenting. 
+
+The tabs for the 11 cybersecurity domains include categories for different objectives, and the practices to fulfil those objectives. There is also a section for the previous assessment for easy comparison. 
 
 ---
 Further reading: [Extra course material - Cybermeter](https://terokarvinen.com/kybermittari/)
