@@ -20,6 +20,6 @@ Some updates like h5 and h6 were doing assignments that I unfortunately could no
 ## b) Voluntary: Extras: List and link voluntary extra tasks you have completed.
 
 - h1 - d,e,f) https://github.com/mirosec/cyber-security/blob/main/h1-cyber-science.md#e-install-linux-on-virtual-machine
-- h2 -  f) https://github.com/mirosec/cyber-security/blob/main/h1-cyber-science.md#e-install-linux-on-virtual-machine
+- h2 -  f) https://github.com/mirosec/cyber-security/blob/main/h2-cyber-security-scene.md#f-voluntary-bonus-install-a-feed-reader-and-follow-some-rss--atom-feeds
 - h3 - d) https://github.com/mirosec/cyber-security/blob/main/h3-cyber-lab.md#d-voluntary-bonus-john-the-ripper-install-and-test-john-the-ripper-jumbo-see-karvinen-2023-crack-file-password-with-john-we-might-do-this-together-later
 - h4 - e,f) https://github.com/mirosec/cyber-security/blob/main/h4-feed-me.md#voluntary-e--f-port-scanning-apache-on-local-host---cyber-lab
