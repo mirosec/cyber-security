@@ -100,12 +100,13 @@ Used for inspiration: [CISA response plan](https://www.cisa.gov/sites/default/fi
 
 **3a - Your response cover plan covers all of your critical services**
 
-**Cornelia:** Thank you for joining. In our last Cybermeter assessement meeting we assessed the governance of our critical services, now continuing to minimising the impact of cyber security incidents on our critical services under **3a**, does our response plan cover all of our critical services?
+**Cornelia:** "Thank you for joining. In our last Cybermeter assessement meeting we assessed the governance of our critical services, now continuing to minimising the impact of cyber security incidents on our critical services under **3a**, does our response plan cover all of our critical services?"
 
-**Cecil:** We have worked with Eustace to make a thorough inventory of our current critical services, assets and infrastructure to make sure everything is included in our response plan.
+**Cecil:** "We have worked with Eustace to make a thorough inventory of our current critical services, assets and infrastructure to make sure everything is included in our response plan."
 
 **Eustace:** The plan doesn't however include the infrastructure coming with the planned company acquisition next year. We should update the plan later to make sure everything is included.
 
+The assessment team updates the Cybermeter Excel...
 
 <img width="2236" height="234" alt="image" src="https://github.com/user-attachments/assets/c34786fc-8014-4e9b-98eb-1f7718bca5ae" />
 
@@ -117,6 +118,8 @@ Used for inspiration: [CISA response plan](https://www.cisa.gov/sites/default/fi
 **Harpo:** Our staff consists mostly of young people with low attention spans, so we need to make sure we have the right type of training. I've heard from a colleague in another company that they had a good reception of gamified Hoxhunt phishing training.
 
 **Fiona:** Unfortunately there is no room in the budget for any additional training this year, we could however allocate funds to staff security training next year. 
+
+The Cybermeter Excel is updated again...
 
 
 <img width="3309" height="123" alt="image" src="https://github.com/user-attachments/assets/aa3b1827-e045-4e7a-a3f1-b26713ef6399" />
@@ -133,6 +136,7 @@ Used for inspiration: [CISA response plan](https://www.cisa.gov/sites/default/fi
 
 **Harpo:** Please focus on the big picture and find out what the problem was in our processes, don't put the blame on a single person, I have enough work as it is.
 
+After a pang of guilt, the assessment team makes note for a better future...
 
 <img width="3217" height="220" alt="image" src="https://github.com/user-attachments/assets/6ee7859f-91d2-44f6-8500-df3601dd1bb3" />
 
@@ -164,4 +168,12 @@ Used for inspiration: [CISA response plan](https://www.cisa.gov/sites/default/fi
 
 ## c) Competition. What approaches, models or tools could compete with Kybermittari? Are there any benefits or downsides for those? Feel free to find your own sources. (No tests on computer required. 1-2 examples are enough.)
 
-TBD
+**C2M2**
+
+The Cybersecurity Capability Maturity Model [C2M2](https://www.energy.gov/ceser/cybersecurity-capability-maturity-model-c2m2) would be an obvious competitor to Kybermittari, since it was used to create the domains, practices and MIL's for Kybermittari. There are some differences in tools as C2M2 uses html and pdf tools, unlike the Excel used in Kybermittari. Mostly however, you should choose C2M2 when working globally and Kybermittari, if you are working in Finland, as it's built according to Finnish/EU regulation. Like Kybermittari, it is free to use.
+
+**NIST CSF 2.0 Maturity Assessment**
+
+The CSF 2.0 uses an [Excel tool](https://allaboutgrc.com/nist-csf-2-0-maturity-assessment/) like Kybermittari. The excel itself is simpler while offering similar function to Kybermittari: there is Maturity Score (0-5) on 6 functions, which include 22 categories all with their own scores. Unlike Kybermittari which is maintained by Traficom, CSF is open-source.
+
+
