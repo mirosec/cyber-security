@@ -127,7 +127,7 @@ Used for inspiration: [CISA response plan](https://www.cisa.gov/sites/default/fi
 
 **Cornelia:** One more part and you can go do your push ups, do we have a clear plan on what we're going to do after a cyber incident is over?
 
-**Eustace:** Well, usually we just fix whatever the vulnerability was and then have a retrospective meeting to find someone to blame
+**Eustace:** Well, usually we just fix whatever the vulnerability was and then have a meeting to find someone to blame
 
 **Cecil:** We need to have a formal process, where we find out what actually went wrong, update our policies accordingly and make sure everything is communicated to relevant parties.
 
@@ -141,7 +141,24 @@ Used for inspiration: [CISA response plan](https://www.cisa.gov/sites/default/fi
 
 ## b) Sucks or succeeds. How could Kybermittari process be really useless? How could it be really useful? (No tests on computer required.)
 
-TBD
+[Source](https://www.kyberturvallisuuskeskus.fi/fi/organisaatioiden-tietoturva/kybermittari) used for information on this part
+
+**Kybermittari sucks when...**
+
+- Assessment is not done honestly. The domains and practices are pretty vague and are only as good as the people using them. It's easy to tick a box that everything is covered.
+- You need an actual certification to show auditors. Kybermittari MLI alone is not a proof of cyber security.
+- You need technical depth
+- Not using a framework like C2M2 in conjunction to make sure the practices are implemented in detail
+- You hate Excel files
+
+**Kybermittari succeeds when...**
+
+- You need a free and easily accessible tool to guide you in developing your cyber security maturity
+- You are honest about the state of your cybersec maturity
+- Want a tool for cybersec maturity progress benchmarking 
+- Discussing and working together with management and non-technical stakeholders on improving cyber security
+- You need to report to Finnish authorities
+- Love Excel files
 
 ---
 
