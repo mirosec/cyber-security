@@ -68,7 +68,7 @@ Source for this part: [Traficom Cybermeter - User guide](https://terokarvinen.co
 
 ### Traficom: Kybermittari spreadsheet (The actual tool) - Brief overview
 
-The Cybermeter excel [file](https://terokarvinen.com/kybermittari/files/Kybermittarin%20arviointity%C3%B6kalu_v2.1_20230829.xlsx) opens with a summary page where you can get a comprehensive overview of all the cybersecurity domains and their maturity levels. You can also choose the language for the excel, in this case I chose English to match the assignment. You can also import/export data to/from your current excel.
+The Cybermeter [Excel file](https://terokarvinen.com/kybermittari/files/Kybermittarin%20arviointity%C3%B6kalu_v2.1_20230829.xlsx) opens with a summary page where you can get a comprehensive overview of all the cybersecurity domains and their maturity levels. You can also choose the language for the excel, in this case I chose English to match the assignment. You can also import/export data to/from your current excel.
 
 In the summary you can describe the scope of the assessment and a credible worst-case scenario with a choice of impact severity. There is also a table for identifying critical functions. The summary also includes link to various reports, such as a management report, which gives a clear and simple meter for presenting. 
 
