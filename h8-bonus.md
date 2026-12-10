@@ -8,7 +8,7 @@ This is the eight and final assignment for the course - https://terokarvinen.com
 
 I have updated the visual formatting of all the earlier assignments and added code format to all commands. Later updated sections were titled with **Later update:**. 
 
-Some updates like h5 and h6 were doing assignments that I unfortunately could not do to lack of time on my part. I returned to finish them later, but some parts like h5 voluntaries I'll just have to do after the course since they seemed so interesting. 
+Some updates like h5 and h6 were doing assignments that I unfortunately could not do due to lack of time on my part. I returned to finish them later, but some parts like h5 voluntaries I'll just have to do after the course since they seemed so interesting. 
 
 - h1 - Visual update - https://github.com/mirosec/cyber-security/blob/main/h1-cyber-science.md
 - h2 - Visual update - https://github.com/mirosec/cyber-security/blob/main/h2-cyber-security-scene.md
